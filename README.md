@@ -23,7 +23,6 @@
 - Python、FastAPI
 - Node.js、Express
 - RESTful API 基礎設計與串接
-- C#、ASP.NET Core MVC（基礎練習）
 
 ### 資料庫與資料處理
 - MySQL、SQL
@@ -33,6 +32,7 @@
 - Git、GitHub
 - UML、系統流程與需求整理
 - Power BI、Excel、Word、 PowerPoint、Canva
+
 
 ## 精選作品
 
@@ -94,6 +94,7 @@
 
 - 強化 Vue 與 JavaScript 的實作能力
 - 練習使用 Python 建立與維護 API
+- 練習使用 C# 與 ASP.NET Core MVC 
 - 加強 SQL 查詢與關聯式資料庫概念
 - 學習如何將需求轉換成清楚的功能流程與資料規格
 - 持續了解系統測試、部署與維護的基本流程
