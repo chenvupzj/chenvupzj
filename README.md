@@ -15,10 +15,24 @@
 
 ## 技術與工具
 
-- 前端：Vue.js、JavaScript、HTML、CSS
-- 後端與 API：Python、FastAPI、Node.js、Express
-- 資料庫：MySQL、SQL
-- 其他：Git、Excel、Power BI
+### 前端
+- HTML、CSS、JavaScript
+- Vue.js
+
+### 後端與 API
+- Python、FastAPI
+- Node.js、Express
+- RESTful API 基礎設計與串接
+- C#、ASP.NET Core MVC（基礎練習）
+
+### 資料庫與資料處理
+- MySQL、SQL
+- Python 資料整理與分析
+
+### 其他
+- Git、GitHub
+- UML、系統流程與需求整理
+- Power BI、Excel、Word、 PowerPoint、Canva
 
 ## 精選作品
 
